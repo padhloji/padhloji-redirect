@@ -2,6 +2,6 @@
 # Plain URL  -> auto-named "Server 1", "Server 2", ...
 # Custom name -> Name | url
 padhloji.netlify.app
-random.com
+padhloji.in
 x.com
 instagram.com
